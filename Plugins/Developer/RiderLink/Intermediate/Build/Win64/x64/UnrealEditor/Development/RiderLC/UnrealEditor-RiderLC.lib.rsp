@@ -1,0 +1,12 @@
+/NOLOGO
+/errorReport:prompt
+/MACHINE:x64
+/SUBSYSTEM:WINDOWS
+/experimental:deterministic
+/DEF
+/NAME:"UnrealEditor-RiderLC.dll"
+/IGNORE:4221
+/NODEFAULTLIB
+"C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/Development/RiderLC/Module.RiderLC.cpp.obj"
+"C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/Development/RiderLC/RiderLC.cpp.obj"
+/OUT:"C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Intermediate/Build/Win64/x64/UnrealEditor/Development/RiderLC/UnrealEditor-RiderLC.lib"
