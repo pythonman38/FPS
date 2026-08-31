@@ -333,6 +333,7 @@
 /I "Editor/AnimationEditMode/Public"
 /I "../Intermediate/Build/Win64/UnrealEditor/Inc/EditorInteractiveToolsFramework/UHT"
 /I "Editor/Experimental/EditorInteractiveToolsFramework/Public"
+/I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public/Model"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public/Model/Library"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public/Model/RdEditorProtocol"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source"

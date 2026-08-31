@@ -63,6 +63,7 @@
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RD/thirdparty/CTPL/include"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RD/thirdparty/utf-cpp/include"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source"
+/I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public/Model"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public/Model/Library"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public/Model/RdEditorProtocol"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public"

@@ -111,6 +111,7 @@
 #define rd_core_cpp_EXPORTS 1
 #define spdlog_EXPORTS 1
 #define FMT_EXPORT 1
+#define _DISABLE_CONSTEXPR_MUTEX_CONSTRUCTOR 1
 #define UE_MODULE_NAME "RD"
 #define UE_PLUGIN_NAME "RiderLink"
 #define IMPLEMENT_ENCRYPTION_KEY_REGISTRATION() 

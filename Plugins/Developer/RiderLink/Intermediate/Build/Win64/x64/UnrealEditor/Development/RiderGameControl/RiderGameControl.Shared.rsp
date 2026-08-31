@@ -63,6 +63,7 @@
 /I "Runtime/Core/Public"
 /I "Runtime/TraceLog/Public"
 /I "Runtime/AutoRTFM/Public"
+/I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public/Model"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public/Model/Library"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public/Model/RdEditorProtocol"
 /I "C:/Users/pytho/OneDrive/Documents2/Unreal Projects/FPS/Plugins/Developer/RiderLink/Source/RiderLink/Public"

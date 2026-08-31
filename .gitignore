@@ -49,6 +49,11 @@ SourceArt/**/*.tga
 Binaries/*
 Plugins/*/Binaries/*
 
+# RiderLink plugin generated files
+Plugins/Developer/RiderLink/Binaries/*
+Plugins/Developer/RiderLink/Intermediate/*
+
+
 # Builds
 Build/*
 
